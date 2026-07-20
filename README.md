@@ -38,4 +38,4 @@ El objetivo es identificar patrones de comportamiento financiero, segmentación 
 - Los pagos muestran estacionalidad diaria.
 
 ##  Autor
-Proyecto realizado por **[Luz Angela Villate Paipilla]**, como parte de su portafolio de Analista de Datos.
+Proyecto realizado por **Luz Angela Villate Paipilla**, como parte de su portafolio de Analista de Datos.
